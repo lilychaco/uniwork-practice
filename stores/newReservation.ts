@@ -29,12 +29,12 @@ const slice = createSlice({
     updateNewReservation: (state, action) => {
       return { ...state, ...action.payload };
     },
-    resertNewReservation: () => {
+    resetNewReservation: () => {
       return initialState;
     }
   }
 });
 
-export const { updateNewReservation } = slice.actions;
+export const { updateNewReservation, resetNewReservation } = slice.actions;
 
 export default slice.reducer;

@@ -46,7 +46,7 @@ export const dateChecker = ({ date }: { date: Moment }) => {
     week: any
   ): "Mon" | "Tue" | "Wed" | "Thu" | "Fri" | "Sat" | "Sun" => {
     const weekdays = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
-    if (!(week in weekdays)) {
+    if (!weekdays.includes(week)) {
       return "Mon";
     } else return week;
   };
